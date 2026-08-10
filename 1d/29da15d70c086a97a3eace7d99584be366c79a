@@ -1,0 +1,35 @@
+README.md
+  s_43e00c342a3313::t_b8c43981bdcc59 63-72
+  s_43e00c342a3313::t_de5801cfb268ed 16-19,34,36,44,53-62
+package.json
+  s_43e00c342a3313::t_a1de1b9b512edd 8-10,13-15
+build.mjs
+  s_43e00c342a3313::t_c2b74a9e308047 10
+  h_66e824d23aae73 48,52,56,65
+  s_43e00c342a3313::t_7e458bafea6f05 1-2,6-9,11-47,49-51,53-55,57-64,66-96,100
+src/real-world.ts
+  s_43e00c342a3313::t_295e963467a392 1-5
+.gitignore
+  s_43e00c342a3313::t_e4eb65a1c9b23c 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "1d29da15d70c086a97a3eace7d99584be366c79a",
+  "prompts": {},
+  "humans": {
+    "h_66e824d23aae73": {
+      "author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_43e00c342a3313": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9739ec9-ac11-4e09-8725-9ce67970bf64",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
